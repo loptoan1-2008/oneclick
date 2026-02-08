@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BÁO TƯỜNG 12T1 - TOÁN 1 (2023–2026)</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Be+Vietnam+Pro:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            position: relative;
+            height: 90vh;
+            background: url('baotuongArtboard 1@3x.png') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(0,0,0,0.6),
+                rgba(0,0,0,0.85)
+            );
+        }
+
+        .hero-content {
+            position: relative;
+            text-align: center;
+            color: #fff;
+            animation: fadeUp 1.2s ease;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.6rem;
+            letter-spacing: 5px;
+            margin-bottom: 12px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .hero-line {
+            display: inline-block;
+            width: 90px;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 10px;
+            margin-top: 25px;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== CONTENT ===== */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h2.section-title {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+
+        /* ===== GROUP LINKS ===== */
+        .group-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 80px;
+        }
+
+        .group-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+            transition: 0.3s;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .group-card:hover {
+            transform: translateY(-10px);
+            border: 1px solid var(--accent-color);
+        }
+
+        .group-card h3 {
+            color: var(--accent-color);
+        }
+
+        /* ===== GALLERY ===== */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .photo-item {
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.08);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 45px 20px;
+            margin-top: 70px;
+        }
+
+        .highlight {
+            color: #ffce54;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>BÁO TƯỜNG 12T1</h1>
+        <p>Toán 1 • Niên khóa 2023 – 2026</p>
+        <span class="hero-line"></span>
+    </div>
+</header>
+
+<div class="container">
+
+    <div style="text-align:center;">
+        <h2 class="section-title">Khám phá báo tường 6 nhóm</h2>
+    </div>
+
+    <div class="group-links">
+        <a class="group-card" href="https://loptoan1-2008.github.io/nhom1/DưAn.html" target="_blank"><h3>NHÓM 1</h3></a>
+        <a class="group-card" href="https://loptoan1-2008.github.io/nhom2" target="_blank"><h3>NHÓM 2</h3></a>
+        <a class="group-card" href="https://loptoan1-2008.github.io/nhom3" target="_blank"><h3>NHÓM 3</h3></a>
+        <a class="group-card" href="https://loptoan1-2008.github.io/nhom4/baotuong.html" target="_blank"><h3>NHÓM 4</h3></a>
+        <a class="group-card" href="https://minh-tuan-6.github.io/12T1/12Toan1-23-26.html" target="_blank"><h3>NHÓM 5</h3></a>
+        <a class="group-card" href="https://loptoan1-2008.github.io/nhom6" target="_blank"><h3>NHÓM 6</h3></a>
+    </div>
+
+    <div style="text-align:center;">
+        <h2 class="section-title">Khoảnh khắc 12T1</h2>
+    </div>
+
+    <div class="photo-gallery">
+        <div class="photo-item"><img src="015359a7ceb640e819a78.jpg"></div>
+        <div class="photo-item"><img src="04354cc9dbd855860cc94.jpg"></div>
+        <div class="photo-item"><img src="077dc5db52cadc9485db34.jpg"></div>
+        <div class="photo-item"><img src="10e46843ff52710c284333.jpg"></div>
+        <div class="photo-item"><img src="192e39dbaeca209479db9.jpg"></div>
+        <div class="photo-item"><img src="1b88390cae1d2043790c2.jpg"></div>
+        <div class="photo-item"><img src="29f209059e14104a49057.jpg"></div>
+        <div class="photo-item"><img src="2da84659d1485f16065912.jpg"></div>
+        <div class="photo-item"><img src="363235c1a2d02c8e75c110.jpg"></div>
+        <div class="photo-item"><img src="3ded863211239f7dc63223.jpg"></div>
+        <div class="photo-item"><img src="40725b9fcc8e42d01b9f16.jpg"></div>
+        <div class="photo-item"><img src="4479c9875e96d0c889873.jpg"></div>
+        <div class="photo-item"><img src="4874ec967b87f5d9ac9620.jpg"></div>
+        <div class="photo-item"><img src="513a33d6a4c72a9973d615.jpg"></div>
+        <div class="photo-item"><img src="518afd516a40e41ebd5126.jpg"></div>
+        <div class="photo-item"><img src="547a6a8afd9b73c52a8a11.jpg"></div>
+        <div class="photo-item"><img src="5a2891ce06df8881d1ce17.jpg"></div>
+        <div class="photo-item"><img src="5a55e99f7e8ef0d0a99f31.jpg"></div>
+        <div class="photo-item"><img src="676bc6925183dfdd86926.jpg"></div>
+        <div class="photo-item"><img src="68ea4b2cdc3d52630b2c32.jpg"></div>
+        <div class="photo-item"><img src="696b13ba84ab0af553ba27.jpg"></div>
+        <div class="photo-item"><img src="6a78c6e051f1dfaf86e01.jpg"></div>
+        <div class="photo-item"><img src="6db3b4562347ad19f45619.jpg"></div>
+        <div class="photo-item"><img src="709aa7503041be1fe75030.jpg"></div>
+        <div class="photo-item"><img src="73abdb4a4c5bc2059b4a21.jpg"></div>
+        <div class="photo-item"><img src="9511cdcc5addd4838dcc24.jpg"></div>
+        <div class="photo-item"><img src="a8c9022e953f1b61422e18.jpg"></div>
+        <div class="photo-item"><img src="c1221ccd8bdc05825ccd14.jpg"></div>
+        <div class="photo-item"><img src="c27b7da5eab464ea3da522.jpg"></div>
+        <div class="photo-item"><img src="c5b8976300728e2cd76325.jpg"></div>
+        <div class="photo-item"><img src="cf0b0ac59dd4138a4ac528.jpg"></div>
+        <div class="photo-item"><img src="d797e46f737efd20a46f5.jpg"></div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; Toán 1 – Niên khóa 2023–2026</p>
+    <p>Giáo viên hướng dẫn, hỗ trợ & nhận xét: <span class="highlight">Cô Trang Tin học</span></p>
+</footer>
+
+</body>
+</html>
